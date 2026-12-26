@@ -48,6 +48,9 @@ Ein handgezeichnetes 2D Fantasy Tower Defense Spiel im **Kingdom Rush Frontiers*
 
 ## 🛠️ Lokale Entwicklung & Export
 
+Node.js ab Version 22 verwenden (CI: 24). Die Capacitor-CLI verwendet per
+npm-Override die korrigierte `tar`-Version 8.2.1.
+
 ```bash
 # Entwicklungsserver starten (Web)
 npm run dev
